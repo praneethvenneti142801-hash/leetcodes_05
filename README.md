@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0042-trapping-rain-water) |
+| [0225-implement-stack-using-queues](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0225-implement-stack-using-queues) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -220,4 +221,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0043-multiply-strings) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0225-implement-stack-using-queues) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
