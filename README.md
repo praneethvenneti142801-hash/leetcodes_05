@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0045-jump-game-ii) |
+| [0046-permutations](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0046-permutations) |
 ## Binary Search
 |  |
 | ------- |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0046-permutations) |
 ## Stack
 |  |
 | ------- |
