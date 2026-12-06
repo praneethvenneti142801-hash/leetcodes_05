@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0239-sliding-window-maximum](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0239-sliding-window-maximum) |
 ## Array
 |  |
 | ------- |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0049-group-anagrams) |
+| [0239-sliding-window-maximum](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0239-sliding-window-maximum) |
 ## Binary Search
 |  |
 | ------- |
@@ -172,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0023-merge-k-sorted-lists) |
+| [0239-sliding-window-maximum](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0239-sliding-window-maximum) |
 ## Merge Sort
 |  |
 | ------- |
@@ -232,4 +235,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0232-implement-queue-using-stacks) |
+| [0239-sliding-window-maximum](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/praneethvenneti142801-hash/leetcodes_05/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
